@@ -1,0 +1,15 @@
+.navbar {
+  width: 100%;
+  background-color: none;
+  padding: 20px 50px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: flex;
+  justify-content: space-between;
+}
+
+.themeToggleButton {
+  height: 50px;
+  width: 50px;
+}
